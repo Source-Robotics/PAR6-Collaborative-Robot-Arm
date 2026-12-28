@@ -27,7 +27,7 @@ The Robot Control Box is also required for the PAR6 build. Use the separate [RCB
  M3 | 45 mm | 6 | DIN 912 / ISO 4762 (Socket head cap) 
   M3.5 | 14 mm | 8 | **used for shaft couplers!** DIN 912 / ISO 4762 (Socket head cap) 
 | M3 | 16 mm | 6 | DIN 912 / ISO 4762 (Socket head cap) 
-| M3 | 12 mm | 3 | DIN 912 / ISO 4762 (Socket head cap) 
+| M3 | 12 mm | 4 | DIN 912 / ISO 4762 (Socket head cap) 
 | M4 | 16 mm | 16 | DIN 912 / ISO 4762 (Socket head cap) 
 | M4 | 14 mm | 4 | DIN 912 / ISO 4762 (Socket head cap)
 | M4 | 50 mm | 4 | DIN 912 / ISO 4762 (Socket head cap)
@@ -36,6 +36,7 @@ The Robot Control Box is also required for the PAR6 build. Use the separate [RCB
 | M3 | 22 mm | 4 | DIN 912 / ISO 4762 (Socket head cap)|
 | M3 | 40 mm | 8 | DIN 912 / ISO 4762 (Socket head cap)| 
 | M3| 60 mm | 12 | DIN 912 / ISO 4762 (Socket head cap)| 
+| M3 washer, wide | 9 mm outside | 1 | Holds the cables at joint 5, under an M3x8 |
 
 ---
 
@@ -50,6 +51,7 @@ The Robot Control Box is also required for the PAR6 build. Use the separate [RCB
 | :--- | :--- | :--- | :--- | :--- | 
 | Threadlocker blue | Loctite 243 | 1 | Use for gearbox shaft coupler set screws|  | 
 | Threadlocker green| Loctite 648 | 1 | Use for gearbox shaft couplers and shafts |  | 
+| Cable tie | Small | 1 | Holds the spare length of the J4 cables in the upper arm |  | 
 
 
 
