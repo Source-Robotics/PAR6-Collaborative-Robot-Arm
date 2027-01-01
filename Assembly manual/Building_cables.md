@@ -37,10 +37,10 @@ These cables need to follow the **wiring diagram** (How wires are connected to t
 
 These cables can be bought from multiple stores in different sizes.
 Sizes we need for PAR6 are:
-* 2 x 10cm XH dual female head/plug connector
-* 2 x 10cm ZH dual female head/plug connector
-
-* x x 23cm (difficult size to find use 20 or 30)
+* 1 x 10cm XH dual female head/plug connector (P3)
+* 1 x 10cm ZH dual female head/plug connector (C3)
+* 3 x 23cm XH dual female head/plug connector (P1; difficult size to find, use 20 or 30)
+* 3 x 23cm ZH dual female head/plug connector (C1; difficult size to find, use 20 or 30)
 
 
 ## XH series extension cables
