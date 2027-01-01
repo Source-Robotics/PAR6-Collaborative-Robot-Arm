@@ -17,6 +17,18 @@ If you want to build your own cables this document will provide you with a quick
 
 Watch this video on cable assembly
 
+## Cable tags
+
+Every power and CAN cable of the arm has a tag. The [parts list](../BOM/README.md#wires--cables), the [3D assembly manual](https://docs.source-robotics.com/assembly/par6/) and its wiring picture use the same tags. P is a power cable (JST XH), C is a CAN cable (JST ZH). Put a label with its tag on every cable before you start the assembly.
+
+| Tag | Cable | Quantity | Where it goes | How to build it |
+| :--- | :--- | :--- | :--- | :--- |
+| **P1**, **C1** | 20 to 30 cm, female head at both ends | 3 of each | J5 motor - J6 motor, Gripper connector PCB - J4 wire, J4 motor - Extension wire J6,5,4 | [XH & ZH dual female head cables](#xh--zh-dual-female-head-cables) |
+| **P2**, **C2** | Extension wire 23 cm, female head at one end, male at the other | 2 of each | J5 motor - J6 motor, J4 wire - J4 motor | [XH series extension cables](#xh-series-extension-cables), [ZH series extension cables](#zh-series-extension-cables) |
+| **P3**, **C3** | 10 cm, female head at both ends | 1 of each | J5 motor - Gripper connector PCB | [XH & ZH dual female head cables](#xh--zh-dual-female-head-cables) |
+| **P4**, **C4** | 50 cm, male head at one end, bare wires at the other | 1 of each | Extension wire J6,5,4 - Base Distribution PCB | [Extension wire J6,5,4 - Base Distribution PCB](#extension-wire-j654----base-distribution-pcb) |
+| **P5**, **C5** | 50 cm, female head at one end, bare wires at the other | 3 of each | J3 motor, J2 motor and J1 motor, each to the Base Distribution PCB | [Motor to Base Distribution PCB wire](#motor-to-base-distribution-pcb-wire) |
+
 ## XH & ZH dual female head cables
 These cables need to follow the **wiring diagram** (How wires are connected to the head) shown below! 
 
